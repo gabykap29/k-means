@@ -197,6 +197,19 @@ export default function App() {
         points={points}
       />
 
+      {/* GitHub Repository Floating Footer (Bottom Center) */}
+      <footer className="footer-github">
+        <span>K-Means 3D Simulator</span>
+        <span className="footer-divider">•</span>
+        <a 
+          href="https://github.com/gabykap29/k-means.git" 
+          target="_blank" 
+          rel="noopener noreferrer"
+        >
+          GitHub Repository
+        </a>
+      </footer>
+
       <style>{`
         .app-container {
           position: relative;
@@ -204,6 +217,42 @@ export default function App() {
           height: 100vh;
           overflow: hidden;
           background: radial-gradient(circle at center, #0f172a 0%, #020617 100%);
+        }
+
+        .footer-github {
+          position: absolute;
+          bottom: 20px;
+          left: 50%;
+          transform: translateX(-50%);
+          z-index: 10;
+          font-size: 0.8rem;
+          color: var(--text-secondary);
+          background: rgba(18, 24, 41, 0.65);
+          backdrop-filter: blur(8px);
+          -webkit-backdrop-filter: blur(8px);
+          padding: 6px 16px;
+          border-radius: 20px;
+          border: 1px solid var(--border-color);
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.3);
+        }
+
+        .footer-divider {
+          color: var(--text-muted);
+        }
+
+        .footer-github a {
+          color: var(--accent-cyan);
+          text-decoration: none;
+          font-weight: 500;
+          transition: all 0.2s ease;
+        }
+
+        .footer-github a:hover {
+          color: #ffffff;
+          text-shadow: 0 0 8px var(--accent-cyan);
         }
       `}</style>
     </div>
